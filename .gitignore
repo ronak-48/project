@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+
+# Flask / uploads (keep folder with .gitkeep)
+static/uploads/*
+!static/uploads/.gitkeep
+
+# Optional stray folder at repo root (not static/uploads)
+/uploads/
+
+# YOLO / training artifacts (place *.pt locally or use Git LFS)
+runs/
+*.pt
+
+# Logs
+*.log
